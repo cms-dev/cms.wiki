@@ -13,3 +13,9 @@ Here are some known symptoms and their causes.
 
 **Symptom:** Ranking Web Server misbehaving  
 **Possible cause:** Ensure you are running Tornado 2.0 or higher. (see issue #2)
+
+**Symptom:** Message from ContestWebServer such as:
+```
+WARNING:root:Invalid cookie signature KFZzdW5kdWRlCnAwCkkxMzI5MzQzNzIwCnRw...
+```
+**Possible cause:** The contest secret key (defined in cms.conf) may have been changed and users' browsers are still attempting to use cookies signed with the old key. If this is the case, the problem should correct itself and won't be seen by users.
