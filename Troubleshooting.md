@@ -22,3 +22,6 @@ WARNING:root:Invalid cookie signature KFZzdW5kdWRlCnAwCkkxMzI5MzQzNzIwCnRw...
 
 **Symptom:** The freopen test fails.  
 **Possible cause:** Add the ```dup3``` syscall to the allowed list.
+
+**Symptom:** Importing a contest with ContestImport fails.  
+**Possible cause:** The contest was imported with a previous version of CMS. Wait for us to provide update scripts for exports, or contact us for the fast solution.
