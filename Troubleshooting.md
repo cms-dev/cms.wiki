@@ -25,3 +25,6 @@ WARNING:root:Invalid cookie signature KFZzdW5kdWRlCnAwCkkxMzI5MzQzNzIwCnRw...
 
 **Symptom:** Importing a contest with ContestImport fails.  
 **Possible cause:** The contest was imported with a previous version of CMS. Wait for us to provide update scripts for exports, or contact us for the fast solution.
+
+**Symptom:** ResourceService keeps restarting its services.  
+**Possible cause:** As stated in the README, a reason for this could be that the "process_cmdline" in the configuration isn't suited to your system. To find the one that suits you, you can run a service by hand (for example *cmsLogService*), then run `ps aux` and search for a process that looks like `/usr/bin/python /usr/local/bin/cmsLogService`. The "process_cmdline" corresponding to this would be `["/usr/bin/python", "/usr/local/bin/cms%s", "%d"]`. This value is the default one and should work well on most Ubuntu systems, but for example on some Gentoo systems you may need to use `["/usr/bin/python2.7", "/usr/bin/cms%s", "%d"]`.
