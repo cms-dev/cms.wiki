@@ -41,7 +41,7 @@ The directory will contain a *contest.yaml* file and, for each task, a directory
 
 ## Tasks
 
-Each task needs a file *short_name.yaml* and a directory *short_name*.
+A task whose short name is *short_name* needs a file *short_name.yaml* and a directory *short_name*.
 
 *short_name.yaml* should contain the following values:
 * **nome_breve**  
