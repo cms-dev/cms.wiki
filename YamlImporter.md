@@ -60,3 +60,25 @@ Each task needs a file *short_name.yaml* and a directory *short_name*.
   A list containing the indexes of the testcases whose outcome is public (i.e. the user doesn't need to play a token to see it).
 * **token_initial**, **token_max**, **token_total**, **token_min_interval**, **token_gen_time** and **token_gen_number** (optional, default to *2*, *10*, *None*, *None*, *30* and *2* respectively)  
   Their meaning is described in the Contest section. These rules don't override the ones specified by the contest but they "cumulate": a token is given, can be played, etc... only if both the per-task and per-contest rules allow it.
+
+The task statement should be a PDF document, placed in *testo/testo.pdf* inside the task's directory.
+
+The input and output files should be placed inside the *input* and *output* directories (inside the task's directory), and they should contain files called *input*%d*.txt* and *output*%d*.txt* with %d substituted by every number from zero, included, to *n_input*, excluded.
+
+### Task types
+
+There are different task types. At the moment the ones supported by YamlImporter are Batch (with whitediff), Batch (with comparator) and Communication. YamlImporter will choose among these options based on the files he find inside the task's directory.
+
+* **Batch (with whitediff)** doesn't need any particular file, so it will be used as a "fallback" option in case YamlImporter doesn't recognize any other task type.  
+  In this task type, the solution submitted by the user will be tested on each input in the *input* directory. The solution will have to read its input from *input.txt* and output its result in *output.txt*. The result will then be compared with the "official" output (the one in the *output* directory) using a white diff. If they match then the solution earns full score on that testcase, otherwise no score at all.
+
+* **Batch (with comparator)** needs an executable file to be placed in *cor/correttore*.  
+  This type is very similar to the one above, except that a custom comparator is used to evaluate the user's output, instead of a white diff. The comparator will receive three command line arguments: the filenames where the input is located, the official output and the output of the user's submitted program.
+It will output on stdout the outcome of the evaluation (a float ranging from 0.0 to 1.0) and on stderr a message (for example "Accepted", "Wrong answer", "Invalid output", "Expected X, found Y", ecc...).
+
+* **Communication** needs an executable file to be placed in *cor/manager* and source files for each supported language to be placed in *sol/stub.*%s, with %s substituted by the extension for the language ("pas", "c", "cpp", ...).  
+  This task type sees two independent and parallel running programs communicating with each other. The first one, the manager, is provided by CMS while the other is obtained by compiling the program submitted by the user together with the stub for the corresponding language.  
+  Both program receive two command line arguments: the filename of an input and an output pipe. These pipes are used for the programs to communicate. In addition, the grader has access to the *input.txt* and *output.txt* files (again taken from the *input* and *output* directories).  
+  The grader is supposed to read the data in the input file and the output file (if needed), to send part of it to the other program using the pipes (if needed), to answer some queries that the other program may "ask" him using the pipes (if needed) and, when it decides that the other program has completed or failed the task assigned to it, it should write the outcome on stdout (again, a float ranging from 0.0 to 1.0) and a message on stderr.  
+  The output file provided to the manager is actually an "input file", since the manager has no point in writing something on it (it would have no effect on the evaluation).
+  
