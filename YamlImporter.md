@@ -1,4 +1,4 @@
-**YamlImporter** (and YamlReimporter) are two tools provided by CMS to ease the import of contests and tasks in the database. In this page we will describe the format supported by these tools.
+**YamlImporter** and **YamlReimporter** are two tools provided by CMS to ease the import of contests and tasks in the database. In this page we will describe the format supported by these tools.
 
 ## Contest
 
@@ -8,21 +8,21 @@ The directory will contain a *contest.yaml* file and, for each task, a directory
 
 *contest.yaml* has to be encoded in UTF-8, and it must contain an associative array with the following values:
 * **nome_breve**  
-  The short name of the contest, e.g. *"ioi2011"*. It must be same as the name of the directory of the contest.
+  The short name of the contest, e.g. *"ioi2011day1"*. It must be same as the name of the directory of the contest.
 * **nome**  
-  The full name of the contest, e.g. *"23rd International Olympiad in Informatics"*.
+  The full name of the contest, e.g. *"23rd International Olympiad in Informatics, day 1"*.
 * **token_initial** (optional, defaults to *10000*)  
   The initial number of tokens available, or *None* to completely disable the tokens.
 * **token_max** (optional, defaults to *None*)  
-  The maximum number in any given time, or *None* to not enforce this limitation.
+  The maximum number in any given time, or *None* not to enforce this limitation.
 * **token_total** (optional, defaults to *None*)  
-  The maximum number that can be used in the whole contest, or *None* to not enforce this limitation.
+  The maximum number that can be used in the whole contest, or *None* not to enforce this limitation.
 * **token_min_interval** (optional, defaults to *None*)  
-  The minimum interval in seconds between two uses of a token, or *None* to not enforce this limitation.
+  The minimum interval in seconds between two uses of a token, or *None* not to enforce this limitation.
 * **token_gen_time** (optional, defaults to *None*) and **token_gen_number** (optional, defaults to None)  
-  Every *token_gen_time* minutes from the beginning of the contest we generate *token_gen_number* tokens for each user, or we don't if either is *None*.
+  Every *token_gen_time* minutes from the beginning of the contest we generate *token_gen_number* tokens for each user, or we do not if either is *None*.
 * **inizio** and **fine** (optional, default to *0*)  
-  The UNIX timestamp of the begin and the end of the contest.
+  The UNIX timestamps of the begin and the end of the contest.
 
 * **utenti**  
   The list of users of the contest.
