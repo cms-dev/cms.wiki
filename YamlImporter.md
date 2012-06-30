@@ -57,9 +57,9 @@ A task whose short name is *short_name* needs a file *short_name.yaml* and a dir
 * **score_parameters** (optional, defaults to *100.0 / n_input*)  
   A JSON-encoded string, describing the parameters used to initialize the ScoreType.
 * **risultati**  (optional, defaults to *empty list*)  
-  A list containing the indexes of the testcases whose outcome is public (i.e. the user doesn't need to play a token to see it).
+  A list containing the indexes of the testcases whose outcome is public (i.e. the user does not need to play a token to see it).
 * **token_initial**, **token_max**, **token_total**, **token_min_interval**, **token_gen_time** and **token_gen_number** (optional, default to *2*, *10*, *None*, *None*, *30* and *2* respectively)  
-  Their meaning is described in the Contest section. These rules don't override the ones specified by the contest but they "cumulate": a token is given, can be played, etc... only if both the per-task and per-contest rules allow it.
+  Their meaning is described in the Contest section. These rules do not override the ones specified by the contest but they "cumulate": a token is given, can be played, etc... only if both the per-task and per-contest rules allow it.
 
 The task statement should be a PDF document, placed in *testo/testo.pdf* inside the task's directory.
 
@@ -67,9 +67,9 @@ The input and output files should be placed inside the *input* and *output* dire
 
 ### Task types
 
-There are different task types. At the moment the ones supported by YamlImporter are Batch (with whitediff), Batch (with comparator) and Communication. YamlImporter will choose among these options based on the files he find inside the task's directory.
+There are different task types. At the moment the ones supported by YamlImporter are Batch (with whitediff), Batch (with comparator) and Communication. YamlImporter will choose among these options based on the files it finds inside the task's directory.
 
-* **Batch (with whitediff)** doesn't need any particular file, so it will be used as a "fallback" option in case YamlImporter doesn't recognize any other task type.  
+* **Batch (with whitediff)** does not need any particular file, so it will be used as a "fallback" option in case YamlImporter does not recognize any other task type.  
   In this task type, the solution submitted by the user will be tested on each input in the *input* directory. The solution will have to read its input from *input.txt* and output its result in *output.txt*. The result will then be compared with the "official" output (the one in the *output* directory) using a white diff. If they match then the solution earns full score on that testcase, otherwise no score at all.
 
 * **Batch (with comparator)** needs an executable file to be placed in *cor/correttore*.  
