@@ -1,3 +1,5 @@
-Welcome to the cms wiki!
+Welcome to the CMS wiki!
+
+[[History]]: links to all released versions of CMS and their release notes.
 
 [[Troubleshooting]]: tips for getting CMS going for the first time
