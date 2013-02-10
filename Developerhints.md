@@ -4,7 +4,8 @@ When you work on the CMS git repository, please install `pep8` and `pyflakes` an
 
 ```bash
     #!/usr/bin/env bash
-    
+
+    COPYRIGHT="`date +%Y` `git config user.name`"
     FILES=$(git diff --cached --name-status | awk '$1 $2 { print $2}' | grep -e \.py$)
     
     if [ -n "$FILES" ]; then
