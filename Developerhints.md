@@ -18,8 +18,8 @@ When you work on the CMS git repository, please install `pep8` and `pyflakes` an
         fi
 
         MISSCP=0
-        for i in "$FILES"; do
-            git show ":$i" | grep "$COPYRIGHT"
+        for i in $FILES; do
+            git show ":$i" | grep -q "$COPYRIGHT"
             CP=$?
             if [ "$CP" != 0 ]; then
                 echo "Missing copyright for file $i."
