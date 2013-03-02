@@ -6,7 +6,7 @@ When you work on the CMS git repository, please install `pep8` and `pyflakes` an
     #!/usr/bin/env bash
 
     COPYRIGHT="`date +%Y` `git config user.name`"
-    FILES=$(git diff --cached --name-status | awk '$1 $2 { print $2}' | grep -e \.py$)
+    FILES=$(git diff --color=never --cached --name-status | awk '$1 $2 { print $2}' | grep --color=never -e \.py$)
     
     if [ -n "$FILES" ]; then
         pep8 -r $FILES
