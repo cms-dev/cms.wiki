@@ -1,3 +1,5 @@
+**THIS DOCUMENT IS NOT UPDATED ANYMORE!** Please consult the full CMS documentation at http://cms.readthedocs.org/.
+
 **YamlImporter** and **YamlReimporter** are two tools provided by CMS to ease the import of contests and tasks in the database. In this page we will describe the format supported by these tools.
 
 ## Contest
