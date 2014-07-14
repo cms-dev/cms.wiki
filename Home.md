@@ -5,3 +5,5 @@ Welcome to the CMS wiki!
 [[DeveloperHints]]: hints about how to develop CMS
 
 [[CompilingDocs]]: how to compile the documentation
+
+[[HowToRelease]]: how to release CMS
