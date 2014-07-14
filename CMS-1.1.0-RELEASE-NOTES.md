@@ -7,7 +7,7 @@ International Olympiad, two major regional contests and many other
 national and local competitions.
 
 In addition to the brief summary below, you can find a more in-depth
-discussion on the new release in a paper by the authors:
+discussion on the new release in a paper by CMS core developers:
 
 Stefano Maggiolo, Giovanni Mascellani, Luca Wehrstedt. CMS: a Growing
 Grading System. *Olympiad in Informatics*, vol. 8 (2014), pp. 123-132
