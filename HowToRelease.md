@@ -6,22 +6,22 @@ version 1.1):
 
 2. Create a branch for the version number:
 
-```
-git checkout -b v1.1
-```
+   ```
+   git checkout -b v1.1
+   ```
 
 3. Commit new version number (one change in `setup.py`, one in
    `docs/conf.py`):
 
-```
-git commit -a -m 'Version 1.1.0'
-```
+   ```
+   git commit -a -m 'Version 1.1.0'
+   ```
 
 4. Tag the commit:
 
-```
-git tag v1.1.0
-```
+   ```
+   git tag v1.1.0
+   ```
 
 5. Push branch and tag to the repository. Push also changes to the
    wiki.
