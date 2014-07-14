@@ -1,4 +1,4 @@
-Release date: July X, 2014
+Release date: July 14, 2014
 
 Link to the package: https://github.com/cms-dev/cms/archive/v1.1.0.tar.gz
 
