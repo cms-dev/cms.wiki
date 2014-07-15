@@ -43,6 +43,10 @@ version 1.1):
    that there are no 404 errors around (in wiki and in docs). Also
    check that documentation have been compiled correctly.
 
+1. Push the new version number for the stable and development version
+   in the website (for the stable version update also the URLs of the
+   links).
+
 1. Send Release Notes to the mailing list (for reference:
    http://www.freelists.org/post/contestms/CMS-100-RELEASE-NOTES).
 
