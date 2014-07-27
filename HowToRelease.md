@@ -53,4 +53,4 @@ version 1.1):
 1. Go back to `master` and commit new version numbers (one change in
    `setup.py`, two changes in `docs/conf.py`).
 
-
+1. Close the milestone on GitHub.
