@@ -1,6 +1,6 @@
 Release date: February 1, 2014
 
-Link to the package: https://github.com/cms-dev/cms/archive/v1.2.0.tar.gz
+Link to the package: https://github.com/cms-dev/cms/releases/download/v1.2.0/v1.2.0.tar.gz
 
 CMS 1.2 starts a new process of smaller, bi-annual releases that we hope to continue in the future. For news on the project, make sure to follow @contestms at https://twitter.com/contestms.
 
