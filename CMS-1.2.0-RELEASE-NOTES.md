@@ -1,4 +1,4 @@
-Release date: February 1, 2014
+Release date: February 1, 2015
 
 Link to the package: https://github.com/cms-dev/cms/releases/download/v1.2.0/v1.2.0.tar.gz
 
