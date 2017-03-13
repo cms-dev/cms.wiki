@@ -1,7 +1,7 @@
 This page lists all released versions of CMS with links to their release notes.
 
 # Branch 1.3
-* [[Version 1.3.rc0|CMS 1.3.rc0 RELEASE NOTES]] (March 12, 2017)
+* [[Version 1.3.rc0|CMS 1.3.rc0 RELEASE NOTES]] (March 13, 2017)
 
 # Branch 1.2
 * [[Version 1.2.0|CMS 1.2.0 RELEASE NOTES]] (February 1, 2015)
