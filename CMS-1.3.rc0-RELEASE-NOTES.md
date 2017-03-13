@@ -1,4 +1,4 @@
-Release date: March 12, 2017
+Release date: March 13, 2017
 
 Link to the package: https://github.com/cms-dev/cms/releases/download/v1.3.rc0/v1.3.rc0.tar.gz
 
