@@ -40,7 +40,7 @@ class Cls(object):
 
 Note that
 * everything is written with the imperative form;
-* there should be an initial stand-along first line, that can be followed by a longer description, possibly with multiple paragraphs;
+* there should be an initial stand-alone first line, that can be followed by a longer description, possibly with multiple paragraphs;
 * there are blank lines between: the first line, each paragraph of the longer description, the arguments section, the return section, the exceptions section, and at the end;
 
 For very short and simple functions, you can simplify the docstring as needed (but please err on the verbosity side). If a single line, it should look like this:
@@ -54,7 +54,7 @@ def sqrt(x):
 
 To contribute, please send an email to contestms-dev@freelists.org, or ping us on gitter with what you plan to do (unless uncontroversial and/or small), so that we can agree on the best way to implement it.
 
-We appreciate small commits that do one thing, but also that, when possible, each commit doesn't break the master branch. Please use your best judgement for the size of the commit according to these guidelines. If a commit break master, we at least require to push together all commits until master is fixed.
+We appreciate small commits that do one thing, but also that, when possible, each commit doesn't break the master branch. Please use your best judgement for the size of the commit according to these guidelines. If a commit breaks master, we at least require to push together all commits until master is fixed.
 
 We also appreciate a tidy history, so after you write all your code, consider tidying up the commits to reflect what you did at the end, which is usually a simplified version of the process that you followed to reach the final state. Moreover, each commit should not have PEP 8 or pyflakes warnings (see below for how to make sure you don't introduce any). 
 
