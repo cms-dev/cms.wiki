@@ -14,7 +14,7 @@ nothing important slips in.
 
 ### Release.
 
-1. Checkout the master branch:
+1. Checkout the master branch (or the vX.Y branch if this is not the first release for vX.Y):
 
    ```
    git checkout master
