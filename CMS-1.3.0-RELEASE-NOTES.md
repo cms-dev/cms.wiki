@@ -11,3 +11,4 @@ What's new
 - Fix inability to submit in OutputOnly tasks. 
 - Don't recreate participations (and thus lose their submissions) when reimporting a contest.
 - Remove a few short flags for some risky operations in scripts.
+- Includes all the changes from 1.3.rc0: https://github.com/cms-dev/cms/wiki/CMS-1.3.rc0-RELEASE-NOTES
