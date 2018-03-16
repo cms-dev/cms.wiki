@@ -59,8 +59,9 @@ nothing important slips in.
    ```bash
    git clone https://github.com/cms-dev/cms.git
    cd cms
+   git checkout vX.Y
    git submodule update --init
-   rm -rf .git isolate/.git
+   rm -rf .git .gitmodules isolate/.git
    cd ..
    tar zcf vX.Y.Z.tar.gz cms
    ```
