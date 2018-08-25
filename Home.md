@@ -2,8 +2,12 @@ Welcome to the CMS wiki!
 
 [[History]]: links to all released versions of CMS and their release notes.
 
-[[Contributing]]: how to contribute, and some hints about how to develop CMS
+[How to contribute](Contributing), and some hints about how to develop CMS
 
-[[CompilingDocs]]: how to compile the documentation
+[How to release CMS](HowToRelease)
 
-[[HowToRelease]]: how to release CMS
+[How to compile the documentation](CompilingDocs)
+
+[How to update isolate's submodule](How-to-update-isolate's-submodule)
+
+[How to update polygon's testlib](How-to-update-polygon's-testlib)
