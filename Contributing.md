@@ -73,7 +73,7 @@ COPYRIGHT="`date +%Y` `git config user.name`"
 FILES=$(git diff --color=never --cached --name-status | awk '$1 $2 { print $2}' | grep --color=never -e \.py$)
     
 if [ -n "$FILES" ]; then
-    pep8 -r $FILES
+    pycodestyle -r $FILES
     p8=$?
     pyflakes $FILES
     pf=$?
