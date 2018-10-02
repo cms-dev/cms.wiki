@@ -25,9 +25,9 @@ What's new
 
 - Grading
   - Improved safety of task types:
-  - All operations have a timeout, even those supposedly safe (and compilation limits are tweakable via hidden configurations).
-  - Sandboxes are not recycled between evaluation and checking.
-  - Deprecated TwoSteps as Communication is a safer replacement.
+    - All operations have a timeout, even those supposedly safe (and compilation limits are tweakable via hidden configurations).
+    - Sandboxes are not recycled between evaluation and checking.
+    - Deprecated TwoSteps as Communication is a safer replacement.
   - Allowed stub-less compilation and standard I/O in Communication tasks.
   - Improved the validation of the task configurations, and error reporting.
   - Allowed memory limits higher than 2GB.
@@ -45,7 +45,7 @@ What's new
 
 - Updates
   - CMS now runs under both Python 2 and Python 3.
-  - Python 2 support will be dropped starting from the next version.
+    - Python 2 support will be dropped starting from the next version.
   - Updated isolate to v1.6.
   - Updated polygon's testlib.h to version 0.9.21.
   - Updated database model (among other changes, used better types).
