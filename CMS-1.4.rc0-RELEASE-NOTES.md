@@ -63,4 +63,3 @@ What's new
   - Switched from Tornado to Jinja2 (for templates) and Babel (for localization).
   - Fixed the database schema so that PostgreSQL’s vacuum tool does not think CMS's files are unused and can be removed.
   - Printjobs are now exported correctly in the dumps.
-
