@@ -32,7 +32,9 @@ nothing important slips in.
 
    [Example](https://github.com/cms-dev/cms/commit/3e43eeb60d5d56bfa1e575fc213ac14b936b7831).
 
-1. Create a new page in the wiki containing the release notes, and update
+1. Create a new page in the wiki containing the release notes,
+   copying the structure from a previous release (changing the
+   date and the link to what will be the package URL), and update
    the history page to link to that page.
 
 1. Create a branch for the new version (*without the micro*):
@@ -48,7 +50,7 @@ nothing important slips in.
    ```
 
 1. Open https://github.com/cms-dev/cms/releases, click on "Draft a new
-   release", insert `vX.Y.Z` as tag name and select the `vX.Y` branch
+   release", insert `vX.Y.Z` as tag version and select the `vX.Y` branch
    as target. Leave the release title blank, and copy the release notes
    (apart from the first two lines with date and link).
    Manually create a .tar.gz archive with the sources and attach it
@@ -68,7 +70,7 @@ nothing important slips in.
 
    Publish the release.
 
-1. Wait for the new branch (the branch, not the tag!) to pop up in the
+1. Wait for the new branch (the branch, not the tag, that is vX.Y) to pop up in the
    ReadTheDocs [control panel](https://readthedocs.org/projects/cms/versions/) 
    (it takes a bit for RTD to realize that a
    new branch has been pushed; I did not find any way to force
@@ -81,10 +83,11 @@ nothing important slips in.
    correctly.
 
 1. Push the new version numbers for the stable and the development
-   versions on the website (for the stable version, update also the
+   versions on cms-dev.github.io (for the stable version, update also the
    URLs of the links).
 
-1. Send the release notes to the mailing list (for reference:
+1. Send the release notes to the mailing list copying the text version
+   from the wiki (for reference:
    http://www.freelists.org/post/contestms/CMS-100-RELEASE-NOTES).
 
 1. Set the version numbers in the source files to the next version
