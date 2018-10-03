@@ -12,6 +12,22 @@ nothing important slips in.
 
 1. Send a call for translations when strings are stable, like http://www.freelists.org/post/contestms/Call-for-translations
 
+1. Test manually all those parts that are not tested automatically and don't appear often in the development workflow, including the following.
+
+   - RPC from AWS (e.g., submission queue).
+   - RS and resource page (graphs, ability to kill and autorestart service, and set not to autorestart).
+   - Notification (web & desktop) in AWS and CWS for questions, announcements, ...
+   - Datasets operations (make live, score comparison, automessaging).
+   - Auto update of scores in CWS.
+   - CWS localization.
+   - Everything about RWS.
+   - Running AWS/CWS/RWS on non-base URLs.
+   - User tests.
+   - Tokens.
+   - Analysis mode, unofficial submissions.
+   - IP autologin.
+
+
 ### Release.
 
 1. Checkout the master branch (or the vX.Y branch if this is not the first release for vX.Y):
