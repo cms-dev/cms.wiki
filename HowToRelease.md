@@ -8,9 +8,15 @@ appropriate version number.
 1. Search for all TODOs, FIXMEs, and XXXs in the code to make sure that
 nothing important slips in.
 
-1. Do a run of pydocchecker to fix the type annotations.
+1. ~~Do a run of pydocchecker to fix the type annotations.~~ (TODO: use a different type checker?)
 
-1. Send a call for translations when strings are stable, like http://www.freelists.org/post/contestms/Call-for-translations
+1. Download translations:
+
+   - Visit https://cms-dev.oneskyapp.com/admin/export/phrases/project/392655
+   - Select file format: `.po`
+   - Click "Export", a zip will be downloaded
+   - Unpack the zip file in a folder, e.g. `~/new-translations`
+   - Run `./scripts/copy_translations.py ~/new-translations ~/cms-repository`
 
 1. Test manually all those parts that are not tested automatically and don't appear often in the development workflow, including the following.
 
