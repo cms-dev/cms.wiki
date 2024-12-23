@@ -16,7 +16,7 @@ nothing important slips in.
    - Select file format: `.po`
    - Click "Export", a zip will be downloaded
    - Unpack the zip file in a folder, e.g. `~/new-translations`
-   - Run `./scripts/copy_translations.py ~/new-translations ~/cms-repository`
+   - Run `./copy_translations.py ~/new-translations .` from the CMS git repository
 
 1. Test manually all those parts that are not tested automatically and don't appear often in the development workflow, including the following.
 
