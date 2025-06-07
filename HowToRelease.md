@@ -36,10 +36,10 @@ nothing important slips in.
 
 ### Release.
 
-1. Checkout the master branch (or the vX.Y branch if this is not the first release for vX.Y):
+1. Checkout the main branch (or the vX.Y branch if this is not the first release for vX.Y):
 
    ```
-   git checkout master
+   git checkout main
    ```
 
 1. Update the version number in the source files (there's one
@@ -52,7 +52,7 @@ nothing important slips in.
    https://github.com/cms-dev/cms/wiki/CMS-X.Y.Z-RELEASE-NOTES
    ```
 
-   [Example](https://github.com/cms-dev/cms/commit/3e43eeb60d5d56bfa1e575fc213ac14b936b7831).
+   [Example](https://github.com/cms-dev/cms/commit/7c9fec8aa1a25ec93d624aebf815804dd93df9db).
 
 1. Create a new page in the wiki containing the release notes,
    copying the structure from a previous release (changing the
@@ -65,10 +65,10 @@ nothing important slips in.
    git branch vX.Y
    ```
 
-1. Push both the `master` (if this is the first release for vX.Y) and the `vX.Y` branches:
+1. Push both the `main` (if this is the first release for vX.Y) and the `vX.Y` branches:
 
    ```
-   git push origin master vX.Y
+   git push origin main vX.Y
    ```
 
 1. Open https://github.com/cms-dev/cms/releases, click on "Draft a new
